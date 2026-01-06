@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../New folder (3)"
+		},
+		{
+			"path": "../Qatar Residents"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "NAVIGATION BAR"
+	}
+}
